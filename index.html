@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Ceremony | Authentic Tea Experiences</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul class="nav-links nav-left">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ceremonies.html">Ceremonies</a></li>
+        </ul>
+        <a href="index.html" class="logo">
+            <img src="images/logo_raw2.svg" alt="Tea Ceremony">
+        </a>
+        <ul class="nav-links nav-right">
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>The Art of Tea</h1>
+            <p>Experience the tranquility and tradition of authentic tea ceremonies.
+               A journey of mindfulness, connection, and the perfect cup.</p>
+            <a href="ceremonies.html" class="btn btn-primary">Explore Ceremonies</a>
+            <a href="booking.html" class="btn btn-secondary">Book Experience</a>
+        </div>
+    </section>
+
+    <!-- Ceremonies Overview -->
+    <section>
+        <h2 class="section-title">Our Ceremonies</h2>
+        <p class="section-subtitle">Each ceremony is a unique experience, carefully crafted to transport you
+           to a world of peace and reflection.</p>
+
+        <div class="ceremonies-grid">
+            <!-- Lu Yu's Water Boiling Method -->
+            <a href="luyu.html" class="ceremony-card">
+                <div class="ceremony-image">
+                    <img src="images/tea_pancha.png" alt="Lu Yu's Water Boiling Method">
+                </div>
+                <div class="ceremony-content">
+                    <h3>Lu Yu's Water Boiling Method</h3>
+                    <p>Tang Dynasty Tea Practice. Experience the ancient art of tea preparation
+                       as documented by the Tea Sage Lu Yu in the Classic of Tea.</p>
+                    <div class="ceremony-details">
+                        <span>90 minutes</span>
+                        <span class="ceremony-price">€95 per person</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Pin Cha -->
+            <a href="pincha.html" class="ceremony-card">
+                <div class="ceremony-image">
+                    <img src="images/pincha_ceremony.png" alt="Pin Cha Tea Appreciation">
+                </div>
+                <div class="ceremony-content">
+                    <h3>Pin Cha (品茶)</h3>
+                    <p>The Art of Tea Appreciation. Learn to taste and evaluate tea with all your
+                       senses, discovering the subtle nuances of premium Chinese teas.</p>
+                    <div class="ceremony-details">
+                        <span>75 minutes</span>
+                        <span class="ceremony-price">€75 per person</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Gongfu Cha -->
+            <a href="gongfu.html" class="ceremony-card">
+                <div class="ceremony-image">
+                    <img src="images/teatraditional4.png" alt="Gongfu Cha Ceremony">
+                </div>
+                <div class="ceremony-content">
+                    <h3>Gongfu Cha (工夫茶)</h3>
+                    <p>The Chinese Tea Ceremony. Master the art of making tea with skill using
+                       traditional Yixing clay teapots and precise brewing techniques.</p>
+                    <div class="ceremony-details">
+                        <span>90 minutes</span>
+                        <span class="ceremony-price">€85 per person</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Tea Catering -->
+            <a href="catering.html" class="ceremony-card">
+                <div class="ceremony-image">
+                    <img src="images/tea_events.png" alt="Tea Catering for Events">
+                </div>
+                <div class="ceremony-content">
+                    <h3>Tea Catering for Events</h3>
+                    <p>Bring the tea ceremony to your special occasion. Perfect for corporate events,
+                       weddings, and private gatherings of any size.</p>
+                    <div class="ceremony-details">
+                        <span>Custom duration</span>
+                        <span class="ceremony-price">Custom pricing</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Past Events Gallery -->
+    <section class="gallery-section">
+        <h2 class="section-title">Past Events</h2>
+        <p class="section-subtitle">Moments from our ceremonies and gatherings.</p>
+        <div class="events-gallery">
+            <div class="gallery-item">
+                <img src="images/luyu2.jpg" alt="Lu Yu ceremony event">
+            </div>
+            <div class="gallery-item">
+                <img src="images/teemix.jpg" alt="Tea preparation at event">
+            </div>
+            <div class="gallery-item">
+                <img src="images/teapur.jpg" alt="Tea pouring ceremony">
+            </div>
+            <div class="gallery-item">
+                <img src="images/teetassen.jpg" alt="Tea cups at event">
+            </div>
+            <div class="gallery-item">
+                <img src="images/tea_events.png" alt="Tea event gathering">
+            </div>
+            <div class="gallery-item">
+                <img src="images/teabrett.jpg" alt="Tea tray setup">
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section" style="text-align: center; background-color: var(--primary-green); color: var(--warm-white);">
+        <h2 style="color: var(--warm-white); font-size: 36px; font-weight: normal; margin-bottom: 20px;">
+            Begin Your Journey
+        </h2>
+        <p style="max-width: 500px; margin: 0 auto 30px; opacity: 0.9;">
+            Book your tea ceremony experience today and discover the ancient art of mindful tea.
+        </p>
+        <a href="booking.html" class="btn" style="background: transparent; border: 2px solid var(--warm-white); color: var(--warm-white);">
+            Book Now
+        </a>
+    </section>
+
+    <!-- Scroll Navigation Script -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="ceremonies.html">Ceremonies</a>
+            <a href="booking.html">Book Now</a>
+        </div>
+        <p>&copy; 2026 Tea Ceremony. All rights reserved.</p>
+    </footer>
+</body>
+</html>

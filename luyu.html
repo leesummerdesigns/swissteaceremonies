@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lu Yu's Water Boiling Method | Tea Ceremony</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-dark">
+        <ul class="nav-links nav-left">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ceremonies.html">Ceremonies</a></li>
+        </ul>
+        <a href="index.html" class="logo">
+            <img src="images/logo_raw2.svg" alt="Tea Ceremony">
+        </a>
+        <ul class="nav-links nav-right">
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- Two Column Layout -->
+    <section class="ceremony-page-layout">
+        <!-- Left: Description -->
+        <div class="ceremony-description">
+            <div class="ceremony-detail-image">
+                <img src="images/luyu2.jpg" alt="Lu Yu's Water Boiling Method" style="background-color: var(--cream);">
+            </div>
+
+            <h2>Lu Yu's Water Boiling Method</h2>
+
+            <h3>Historical Origin</h3>
+            <p>Lu Yu (733–804), the Tang dynasty scholar known as the "Sage of Tea," laid the foundations of Chinese tea culture in his work The Classic of Tea (《茶经》). While Lu Yu did not create a formal tea ceremony in the modern sense, he described a precise and influential method for boiling water, treating water as the soul of tea.</p>
+
+            <h3>Philosophy</h3>
+            <p>For Lu Yu, water was not merely heated—it was read. The quality of tea depended on the vitality of the water, which could be observed through sound, movement, and bubbles. His method reflects early scientific observation expressed through poetic language.</p>
+
+            <h3>The Process</h3>
+            <p>Water is heated slowly in a kettle over a flame. As the temperature rises, the host observes three distinct stages of boiling:</p>
+
+            <ul>
+                <li><strong>First boil:</strong> Small bubbles appear along the bottom of the kettle, described as "fish eyes." The water is awakening.</li>
+                <li><strong>Second boil:</strong> Bubbles rise in steady streams like "strings of pearls." This is the ideal moment for tea preparation.</li>
+                <li><strong>Third boil:</strong> A full rolling boil. Lu Yu warned that at this stage the water's energy is dispersed and the tea's character is diminished.</li>
+            </ul>
+
+            <p>Tea preparation traditionally occurs at the second boil, using different types of tea. The emphasis is on timing, attentiveness, and restraint.</p>
+
+            <div class="ceremony-images-row" style="margin-top: 40px;">
+                <div class="ceremony-detail-image">
+                    <img src="images/luyu1.jpg" alt="Traditional Tea Preparation" style="background-color: var(--cream);">
+                </div>
+                <div class="ceremony-detail-image">
+                    <img src="images/luyu-detail-3.jpg" alt="Tea Implements" style="background-color: var(--cream);">
+                </div>
+            </div>
+
+            <h3>Experience</h3>
+            <p>This method is quiet, observational, and meditative. It trains sensitivity to subtle changes and places water—not tea leaves—at the center of the ritual. This method is intended for those who wish to experience tea chemistry and the different states of its expression. Participants are encouraged to take part in the ritual, allowing them to learn something they can carry with them and practice at home.</p>
+
+            <h3>What's Included</h3>
+            <ul>
+                <li>Tasting of different traditional teas</li>
+                <li>Demonstration of the Tang dynasty brewing method</li>
+                <li>Historical context and Lu Yu's philosophy</li>
+                <li>Take-home samples of the teas used in the ceremony</li>
+            </ul>
+        </div>
+
+        <!-- Right: Booking Sidebar -->
+        <div class="ceremony-sidebar">
+            <div class="ceremony-info-box" style="margin-bottom: 30px;">
+                <div class="info-item">
+                    <span>Duration</span>
+                    <strong>60 minutes</strong>
+                </div>
+                <div class="info-item">
+                    <span>Group Size</span>
+                    <strong>2-6 guests</strong>
+                </div>
+                <div class="info-item">
+                    <span>Price</span>
+                    <strong>€95 per person</strong>
+                </div>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+                <h3 style="color: var(--primary-green); margin-bottom: 20px; font-weight: normal;">Book This Ceremony</h3>
+                <input type="hidden" name="ceremony" value="luyu">
+
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Preferred Time *</label>
+                    <select id="time" name="time" required>
+                        <option value="">Select time...</option>
+                        <option value="10:00">10:00 AM</option>
+                        <option value="14:00">2:00 PM</option>
+                        <option value="17:00">5:00 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests *</label>
+                    <select id="guests" name="guests" required>
+                        <option value="">Select guests...</option>
+                        <option value="2">2 guests - €190</option>
+                        <option value="3">3 guests - €285</option>
+                        <option value="4">4 guests - €380</option>
+                        <option value="5">5 guests - €475</option>
+                        <option value="6">6 guests - €570</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Special Requests</label>
+                    <textarea id="message" name="message" placeholder="Any dietary requirements or questions..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center;">
+                    Request Booking
+                </button>
+
+                <p style="text-align: center; margin-top: 15px; font-size: 12px; color: var(--text-light);">
+                    50% deposit required to confirm
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Scroll Navigation Script -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('date').setAttribute('min', today);
+        });
+
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your booking request! We will contact you within 24 hours to confirm your reservation.');
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="ceremonies.html">Ceremonies</a>
+            <a href="booking.html">Book Now</a>
+        </div>
+        <p>&copy; 2024 Tea Ceremony. All rights reserved.</p>
+    </footer>
+</body>
+</html>

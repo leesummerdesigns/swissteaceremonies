@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed | Tea Ceremony</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .confirmation-section {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 80px 24px;
+        }
+
+        .confirmation-content {
+            max-width: 520px;
+        }
+
+        .confirmation-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background-color: var(--primary-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px;
+        }
+
+        .confirmation-icon svg {
+            width: 36px;
+            height: 36px;
+            stroke: white;
+            fill: none;
+            stroke-width: 2.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .confirmation-content h1 {
+            font-size: 2rem;
+            margin-bottom: 16px;
+            color: var(--text-dark);
+        }
+
+        .confirmation-content p {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul class="nav-links nav-left">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ceremonies.html">Ceremonies</a></li>
+        </ul>
+        <a href="index.html" class="logo">
+            <img src="images/logo_raw2.svg" alt="Tea Ceremony">
+        </a>
+        <ul class="nav-links nav-right">
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <section class="confirmation-section">
+        <div class="confirmation-content">
+            <div class="confirmation-icon">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            <h1>Thank you for your booking</h1>
+            <p>We have received your request and will get back to you as soon as possible to confirm your experience.</p>
+            <a href="index.html" class="btn btn-primary">Back to Home</a>
+        </div>
+    </section>
+
+    <!-- Scroll Navigation Script -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="ceremonies.html">Ceremonies</a>
+            <a href="booking.html">Book Now</a>
+        </div>
+        <p>&copy; 2024 Tea Ceremony. All rights reserved.</p>
+    </footer>
+</body>
+</html>

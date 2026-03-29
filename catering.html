@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Catering for Events | Tea Ceremony</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-dark">
+        <ul class="nav-links nav-left">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ceremonies.html">Ceremonies</a></li>
+        </ul>
+        <a href="index.html" class="logo">
+            <img src="images/logo_raw2.svg" alt="Tea Ceremony">
+        </a>
+        <ul class="nav-links nav-right">
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- Two Column Layout -->
+    <section class="ceremony-page-layout">
+        <!-- Left: Description -->
+        <div class="ceremony-description">
+            <div class="ceremony-detail-image">
+                <img src="images/tea_cateringhero.png" alt="Tea Catering Event">
+            </div>
+
+            <h2>Tea Catering Experience</h2>
+
+            <h3>Concept</h3>
+            <p>This ceremony combines traditional tea preparation with a curated catering experience. A tea master, dressed in a traditional kimono, prepares and serves tea using classical techniques while guiding guests through different emotional and social states. The ceremony is designed to be both structured and open, allowing guests to engage deeply or casually.</p>
+
+            <h3>Philosophy</h3>
+            <p>Tea has always been more than a beverage—it is a tool for shaping atmosphere. This ceremony treats tea as a medium for mood, rhythm, and connection. Rather than following a single historic form, it draws from traditional practices and applies them to a shared, modern setting.</p>
+
+            <h3>The process</h3>
+            <p>The experience unfolds in phases, each associated with a distinct mood and tea selection:</p>
+
+            <ul>
+                <li><strong>Tranquility:</strong> Gentle, calming teas prepared to slow the breath and settle attention. The focus is on softness, warmth, and quiet presence.</li>
+                <li><strong>Awakeness &amp; focus:</strong> Brighter, more stimulating teas that sharpen the senses and encourage clarity. Preparation emphasizes freshness and precision.</li>
+                <li><strong>Socializing:</strong> Balanced, approachable teas intended for conversation and shared enjoyment. Serving becomes more fluid and interactive.</li>
+            </ul>
+
+            <p>Throughout the ceremony, the tea master prepares tea in a traditional manner, explaining elements of the process when appropriate and allowing silence when it serves the moment.</p>
+
+            <div class="ceremony-images-row" style="margin-top: 40px;">
+                <div class="ceremony-detail-image">
+                    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800&h=400&fit=crop" alt="Corporate Tea Event">
+                </div>
+                <div class="ceremony-detail-image">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&h=400&fit=crop" alt="Wedding Tea Service">
+                </div>
+            </div>
+
+            <h3>Tea bar experience</h3>
+            <p>Alongside the guided ceremony, a tea bar remains open. Guests may approach the tea master at any time to request a tea aligned with their current mood or preference. This creates a parallel experience: structured ceremony for those who wish to follow it, and open hospitality for those who prefer informality.</p>
+
+            <h3>Experience</h3>
+            <p>All teas are included and served without limitation. Guests are free to move between observation, participation, and conversation. The atmosphere shifts naturally over time—from quiet attentiveness to relaxed social exchange—guided by tea rather than instruction.</p>
+
+            <p>This ceremony invites guests to experience tea not only as tradition, but as a living practice that adapts to human needs in the present moment.</p>
+        </div>
+
+        <!-- Right: Quote Request Sidebar -->
+        <div class="ceremony-sidebar">
+            <div class="ceremony-info-box" style="margin-bottom: 30px;">
+                <div class="info-item">
+                    <span>Duration</span>
+                    <strong>Custom</strong>
+                </div>
+                <div class="info-item">
+                    <span>Group Size</span>
+                    <strong>10-100+</strong>
+                </div>
+                <div class="info-item">
+                    <span>Price</span>
+                    <strong>Custom quote</strong>
+                </div>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+                <h3 style="color: var(--primary-green); margin-bottom: 20px; font-weight: normal;">Request a Quote</h3>
+                <input type="hidden" name="ceremony" value="catering">
+
+                <div class="form-group">
+                    <label for="eventType">Event Type *</label>
+                    <select id="eventType" name="eventType" required>
+                        <option value="">Select type...</option>
+                        <option value="corporate">Corporate Event</option>
+                        <option value="wedding">Wedding</option>
+                        <option value="private">Private Party</option>
+                        <option value="cultural">Cultural Event</option>
+                        <option value="product">Product Launch</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Event Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="duration">Duration *</label>
+                    <select id="duration" name="duration" required>
+                        <option value="">Select duration...</option>
+                        <option value="1-2">1-2 hours</option>
+                        <option value="2-3">2-3 hours</option>
+                        <option value="3-4">3-4 hours</option>
+                        <option value="4+">4+ hours</option>
+                        <option value="full">Full day</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Expected Guests *</label>
+                    <select id="guests" name="guests" required>
+                        <option value="">Select count...</option>
+                        <option value="10-20">10-20 guests</option>
+                        <option value="20-40">20-40 guests</option>
+                        <option value="40-60">40-60 guests</option>
+                        <option value="60-100">60-100 guests</option>
+                        <option value="100+">100+ guests</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="serviceType">Service Style</label>
+                    <select id="serviceType" name="serviceType">
+                        <option value="unsure">Not sure yet</option>
+                        <option value="demonstration">Demonstration</option>
+                        <option value="stations">Tasting Stations</option>
+                        <option value="ambient">Ambient Service</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="venue">Venue Location *</label>
+                    <input type="text" id="venue" name="venue" placeholder="City or venue" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Tell Us About Your Event *</label>
+                    <textarea id="message" name="message" placeholder="Please describe your event..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center;">
+                    Request Quote
+                </button>
+
+                <p style="text-align: center; margin-top: 15px; font-size: 12px; color: var(--text-light);">
+                    We'll respond within 48 hours
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Scroll Navigation Script -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('date').setAttribute('min', today);
+        });
+
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your inquiry! We will review your event details and send you a customized proposal within 48 hours.');
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="ceremonies.html">Ceremonies</a>
+            <a href="booking.html">Book Now</a>
+        </div>
+        <p>&copy; 2024 Tea Ceremony. All rights reserved.</p>
+    </footer>
+</body>
+</html>

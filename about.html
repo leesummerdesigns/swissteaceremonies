@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Tea Ceremony</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-dark">
+        <ul class="nav-links nav-left">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ceremonies.html">Ceremonies</a></li>
+        </ul>
+        <a href="index.html" class="logo">
+            <img src="images/logo_raw2.svg" alt="Tea Ceremony">
+        </a>
+        <ul class="nav-links nav-right">
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Page -->
+    <section class="about-page">
+        <div class="about-page-image">
+            <img src="images/tea_hero_image1.jpg" alt="Tea master at work">
+        </div>
+        <div class="about-page-content ceremony-description">
+            <h2>About Me</h2>
+            <p>I am a tea master for whom tea first of all is a state of being. It has changed my view of the world, bringing depth and calm into everyday life. For me, tea is not just a craft, but a way of being present, creating connection, and experiencing each moment with awareness. I lead ceremonies and gatherings with care and attention so that each guest can experience tea as a living practice.</p>
+
+            <h3>My Path</h3>
+            <p>I have been practicing and working with tea for over 10 years. During this time, I completed two tea schools and received a tea master diploma. My experience is not only education, but thousands of hours of hands-on practice—from the first brews to a deep understanding of the process.</p>
+            <p>Over the years, I have drunk hectoliters of tea and studied it from many angles: how to brew and pour properly, how to open taste and state, how to work with temperature and water. I have deepened my knowledge of tea varieties, processing methods, and harvesting, which allows me to truly feel each tea and lead through its full potential.</p>
+            <p>Traveling to India, Sri Lanka, Vietnam, Thailand, and Indonesia allowed me to bring tea practice into many different formats—festivals, spiritual gatherings, parties, weddings, and remembrance ceremonies—giving me a broad and refined perspective in working with tea.</p>
+
+            <h3>What I Offer Today</h3>
+            <p>Today, I create ceremonies ranging from formal to relaxed, both individual and group experiences. My role is to hold the space so you can slow down, reconnect with yourself, and leave feeling more grounded and centered.</p>
+            <p>Whether it is Gongfu Cha, Pin Cha, or a tailored format, I adapt the process to the people and the moment, allowing the tea to lead.</p>
+            <p>I invite you to experience tea not simply as a drink, but as a path to depth, clarity, and inner balance.</p>
+
+            <a href="booking.html" class="btn btn-primary" style="margin-top: 20px;">Book an experience</a>
+        </div>
+    </section>
+
+    <!-- Scroll Navigation Script -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="ceremonies.html">Ceremonies</a>
+            <a href="booking.html">Book Now</a>
+        </div>
+        <p>&copy; 2024 Tea Ceremony. All rights reserved.</p>
+    </footer>
+</body>
+</html>

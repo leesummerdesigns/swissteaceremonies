@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Experience | Tea Ceremony</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav style="background-color: rgba(0,0,0,0.6);">
+        <ul class="nav-links nav-left">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ceremonies.html">Ceremonies</a></li>
+        </ul>
+        <a href="index.html" class="logo">
+            <img src="images/logo_raw2.svg" alt="Tea Ceremony">
+        </a>
+        <ul class="nav-links nav-right">
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section">
+        <h2 class="section-title">Reservation Details</h2>
+        <p class="section-subtitle">Fill out the form below and we'll confirm your booking within 24 hours.</p>
+
+        <form class="booking-form" id="bookingForm">
+            <!-- Ceremony Selection -->
+            <div class="form-group">
+                <label for="ceremony">Select Ceremony *</label>
+                <select id="ceremony" name="ceremony" required>
+                    <option value="">Choose a ceremony...</option>
+                    <option value="luyu">Lu Yu's Water Boiling Method - €95/person (90 min)</option>
+                    <option value="pincha">Pin Cha (品茶) - €75/person (75 min)</option>
+                    <option value="gongfu">Gongfu Cha (工夫茶) - €85/person (90 min)</option>
+                    <option value="catering">Tea Catering for Events - Custom pricing</option>
+                </select>
+            </div>
+
+            <!-- Date and Time -->
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Preferred Time *</label>
+                    <select id="time" name="time" required>
+                        <option value="">Select time...</option>
+                        <option value="10:00">10:00 AM</option>
+                        <option value="11:30">11:30 AM</option>
+                        <option value="14:00">2:00 PM</option>
+                        <option value="15:30">3:30 PM</option>
+                        <option value="17:00">5:00 PM</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Number of Guests -->
+            <div class="form-group">
+                <label for="guests">Number of Guests *</label>
+                <select id="guests" name="guests" required>
+                    <option value="">Select number of guests...</option>
+                    <option value="1">1 guest</option>
+                    <option value="2">2 guests</option>
+                    <option value="3">3 guests</option>
+                    <option value="4">4 guests</option>
+                    <option value="5">5 guests</option>
+                    <option value="6">6 guests</option>
+                    <option value="7-12">7-12 guests (group booking)</option>
+                    <option value="12+">12+ guests (private event)</option>
+                </select>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+            </div>
+
+            <!-- Special Requests -->
+            <div class="form-group">
+                <label for="dietary">Dietary Requirements</label>
+                <select id="dietary" name="dietary">
+                    <option value="none">No special requirements</option>
+                    <option value="vegetarian">Vegetarian</option>
+                    <option value="vegan">Vegan</option>
+                    <option value="gluten-free">Gluten-free</option>
+                    <option value="other">Other (please specify below)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="occasion">Special Occasion (optional)</label>
+                <select id="occasion" name="occasion">
+                    <option value="none">Not a special occasion</option>
+                    <option value="birthday">Birthday</option>
+                    <option value="anniversary">Anniversary</option>
+                    <option value="corporate">Corporate Event</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Additional Notes or Requests</label>
+                <textarea id="message" name="message" placeholder="Any special requests, accessibility needs, or questions..."></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center;">
+                Request Booking
+            </button>
+
+            <p style="text-align: center; margin-top: 20px; font-size: 13px; color: var(--text-light);">
+                By submitting this form, you agree to our booking terms. A 50% deposit is required to confirm your reservation.
+            </p>
+        </form>
+    </section>
+
+    <!-- Contact Information -->
+    <section style="background-color: var(--cream);">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2 class="section-title">Questions?</h2>
+            <p style="color: var(--text-light); margin-bottom: 30px;">
+                We're happy to help you plan your perfect tea experience.
+            </p>
+            <div style="display: flex; justify-content: center; gap: 60px; flex-wrap: wrap;">
+                <div>
+                    <p style="font-size: 14px; color: var(--text-light); margin-bottom: 5px;">Email</p>
+                    <p style="color: var(--primary-green);">hello@teaceremony.com</p>
+                </div>
+                <div>
+                    <p style="font-size: 14px; color: var(--text-light); margin-bottom: 5px;">Phone</p>
+                    <p style="color: var(--primary-green);">+31 20 123 4567</p>
+                </div>
+                <div>
+                    <p style="font-size: 14px; color: var(--text-light); margin-bottom: 5px;">Hours</p>
+                    <p style="color: var(--primary-green);">Tue-Sun, 10am-6pm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll Navigation Script -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="ceremonies.html">Ceremonies</a>
+            <a href="booking.html">Book Now</a>
+        </div>
+        <p>&copy; 2024 Tea Ceremony. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript for form handling -->
+    <script>
+        const { createClient } = supabase;
+        const sb = createClient(
+            'https://ddkwncervneudjguaiej.supabase.co',
+            'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRka3duY2Vydm5ldWRqZ3VhaWVqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODE1MDEsImV4cCI6MjA5MDM1NzUwMX0.3lFTDCyzS3e_R2KdnqHtk64lElLaFmQ52Xdn-9Fuyjc'
+        );
+
+        // Pre-select ceremony from URL parameter
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const ceremony = urlParams.get('ceremony');
+            if (ceremony) {
+                document.getElementById('ceremony').value = ceremony;
+            }
+
+            // Set minimum date to today
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('date').setAttribute('min', today);
+        });
+
+        // Form submission
+        document.getElementById('bookingForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const submitBtn = this.querySelector('button[type="submit"]');
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+
+            const firstName = document.getElementById('firstName').value.trim();
+            const lastName = document.getElementById('lastName').value.trim();
+            const ceremony = document.getElementById('ceremony').value;
+            const guests = document.getElementById('guests').value;
+            const dietary = document.getElementById('dietary').value;
+            const occasion = document.getElementById('occasion').value;
+            const message = document.getElementById('message').value.trim();
+
+            const notesParts = [
+                `Ceremony: ${ceremony}`,
+                `Guests: ${guests}`,
+                `Dietary: ${dietary}`,
+                `Occasion: ${occasion}`,
+            ];
+            if (message) notesParts.push(`Notes: ${message}`);
+
+            const { error } = await sb.from('bookings').insert({
+                name: `${firstName} ${lastName}`,
+                email: document.getElementById('email').value.trim(),
+                phone: document.getElementById('phone').value.trim(),
+                date: document.getElementById('date').value,
+                time: document.getElementById('time').value,
+                notes: notesParts.join(' | '),
+                status: 'pending'
+            });
+
+            if (error) {
+                alert('Something went wrong. Please try again or contact us directly.');
+                console.error(error);
+                submitBtn.textContent = 'Request Booking';
+                submitBtn.disabled = false;
+            } else {
+                window.location.href = 'booking-confirmation.html';
+            }
+        });
+    </script>
+</body>
+</html>
