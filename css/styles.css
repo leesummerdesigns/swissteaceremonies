@@ -47,7 +47,7 @@ nav.nav-dark .nav-links a {
 }
 
 nav.nav-dark .logo img {
-    filter: none;
+    filter: invert(1);
 }
 
 nav.nav-dark.scrolled {
@@ -59,9 +59,8 @@ nav.nav-dark.scrolled {
 }
 
 .logo img {
-    height: 94px;
+    height: 70px;
     width: auto;
-    filter: invert(1);
 }
 
 .nav-links {
