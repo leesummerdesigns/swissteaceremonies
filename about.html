@@ -3,7 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me | Tea Ceremony</title>
+    <title>About the Tea Master | Swiss Tea Ceremonies</title>
+    <meta name="description" content="Meet your tea master: over 10 years of practice, two tea schools, and a tea master diploma. Ceremonies from formal to relaxed, individual and group experiences.">
+    <link rel="icon" type="image/svg+xml" href="images/logo_raw2.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About the Tea Master | Swiss Tea Ceremonies">
+    <meta property="og:description" content="Over 10 years of tea practice, two tea schools, and a tea master diploma — ceremonies that help you slow down and reconnect.">
+    <meta property="og:image" content="https://swissteaceremonies.com/images/tea_hero_image1.jpg">
+    <meta property="og:url" content="https://swissteaceremonies.com/about.html">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -20,6 +27,9 @@
             <li><a href="about.html">About Me</a></li>
             <li><a href="booking.html">Book Now</a></li>
         </ul>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
     <!-- About Page -->
@@ -55,6 +65,13 @@
                 nav.classList.remove('scrolled');
             }
         });
+
+        const navEl = document.querySelector('nav');
+        const navToggle = document.querySelector('.nav-toggle');
+        navToggle.addEventListener('click', function() {
+            navEl.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navEl.classList.contains('open'));
+        });
     </script>
 
     <!-- Footer -->
@@ -64,7 +81,11 @@
             <a href="ceremonies.html">Ceremonies</a>
             <a href="booking.html">Book Now</a>
         </div>
-        <p>&copy; 2026 Tea Ceremony. All rights reserved.</p>
+        <p class="footer-contact">
+            <a href="mailto:misses.c@gmail.com">misses.c@gmail.com</a> &middot;
+            <a href="tel:+41794866815">+41 79 486 68 15</a>
+        </p>
+        <p>&copy; 2026 Swiss Tea Ceremonies. All rights reserved.</p>
     </footer>
 </body>
 </html>

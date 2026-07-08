@@ -3,8 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lu Yu's Water Boiling Method | Tea Ceremony</title>
+    <title>Lu Yu's Water Boiling Method | Swiss Tea Ceremonies</title>
+    <meta name="description" content="Experience Lu Yu's Tang dynasty water boiling method — a quiet, meditative ceremony reading the three boils of water. 60 minutes, 2–6 guests, €95 per person.">
+    <link rel="icon" type="image/svg+xml" href="images/logo_raw2.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lu Yu's Water Boiling Method | Swiss Tea Ceremonies">
+    <meta property="og:description" content="A quiet, meditative Tang dynasty tea ceremony reading the three boils of water. 60 minutes, 2–6 guests, €95 per person.">
+    <meta property="og:image" content="https://swissteaceremonies.com/images/luyu_card.jpg">
+    <meta property="og:url" content="https://swissteaceremonies.com/luyu.html">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
     <!-- Navigation -->
@@ -20,6 +28,9 @@
             <li><a href="about.html">About Me</a></li>
             <li><a href="booking.html">Book Now</a></li>
         </ul>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
     <!-- Two Column Layout -->
@@ -27,7 +38,7 @@
         <!-- Left: Description -->
         <div class="ceremony-description">
             <div class="ceremony-detail-image">
-                <img src="images/luyu2.jpg" alt="Lu Yu's Water Boiling Method" style="background-color: var(--cream);">
+                <img src="images/luyu_implements.jpg" alt="Traditional tea implements over charcoal" style="background-color: var(--cream);">
             </div>
 
             <h2>Lu Yu's Water Boiling Method</h2>
@@ -51,10 +62,10 @@
 
             <div class="ceremony-images-row" style="margin-top: 40px;">
                 <div class="ceremony-detail-image">
-                    <img src="images/luyu1.jpg" alt="Traditional Tea Preparation" style="background-color: var(--cream);">
+                    <img src="images/luyu1.jpg" alt="Painting of the Tea Sage Lu Yu" style="background-color: var(--cream);">
                 </div>
                 <div class="ceremony-detail-image">
-                    <img src="images/luyu-detail-3.jpg" alt="Tea Implements" style="background-color: var(--cream);">
+                    <img src="images/luyu2.jpg" alt="Scholars sharing tea, traditional painting" style="background-color: var(--cream);">
                 </div>
             </div>
 
@@ -129,6 +140,11 @@
                 </div>
 
                 <div class="form-group">
+                    <label for="phone">Phone *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
                     <label for="message">Special Requests</label>
                     <textarea id="message" name="message" placeholder="Any dietary requirements or questions..."></textarea>
                 </div>
@@ -146,6 +162,12 @@
 
     <!-- Scroll Navigation Script -->
     <script>
+        const { createClient } = supabase;
+        const sb = createClient(
+            'https://ddkwncervneudjguaiej.supabase.co',
+            'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRka3duY2Vydm5ldWRqZ3VhaWVqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODE1MDEsImV4cCI6MjA5MDM1NzUwMX0.3lFTDCyzS3e_R2KdnqHtk64lElLaFmQ52Xdn-9Fuyjc'
+        );
+
         window.addEventListener('scroll', function() {
             const nav = document.querySelector('nav');
             if (window.scrollY > 50) {
@@ -155,14 +177,50 @@
             }
         });
 
+        const navEl = document.querySelector('nav');
+        const navToggle = document.querySelector('.nav-toggle');
+        navToggle.addEventListener('click', function() {
+            navEl.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navEl.classList.contains('open'));
+        });
+
         document.addEventListener('DOMContentLoaded', function() {
             const today = new Date().toISOString().split('T')[0];
             document.getElementById('date').setAttribute('min', today);
         });
 
-        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+        document.getElementById('bookingForm').addEventListener('submit', async function(e) {
             e.preventDefault();
-            alert('Thank you for your booking request! We will contact you within 24 hours to confirm your reservation.');
+
+            const submitBtn = this.querySelector('button[type="submit"]');
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+
+            const message = document.getElementById('message').value.trim();
+            const notesParts = [
+                'Ceremony: luyu',
+                `Guests: ${document.getElementById('guests').value}`,
+            ];
+            if (message) notesParts.push(`Notes: ${message}`);
+
+            const { error } = await sb.from('bookings').insert({
+                name: document.getElementById('name').value.trim(),
+                email: document.getElementById('email').value.trim(),
+                phone: document.getElementById('phone').value.trim(),
+                date: document.getElementById('date').value,
+                time: document.getElementById('time').value,
+                notes: notesParts.join(' | '),
+                status: 'pending'
+            });
+
+            if (error) {
+                alert('Something went wrong. Please try again or contact us directly.');
+                console.error(error);
+                submitBtn.textContent = 'Request Booking';
+                submitBtn.disabled = false;
+            } else {
+                window.location.href = 'booking-confirmation.html';
+            }
         });
     </script>
 
@@ -173,7 +231,11 @@
             <a href="ceremonies.html">Ceremonies</a>
             <a href="booking.html">Book Now</a>
         </div>
-        <p>&copy; 2026 Tea Ceremony. All rights reserved.</p>
+        <p class="footer-contact">
+            <a href="mailto:misses.c@gmail.com">misses.c@gmail.com</a> &middot;
+            <a href="tel:+41794866815">+41 79 486 68 15</a>
+        </p>
+        <p>&copy; 2026 Swiss Tea Ceremonies. All rights reserved.</p>
     </footer>
 </body>
 </html>

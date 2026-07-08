@@ -3,7 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Ceremonies | Tea Ceremony</title>
+    <title>Our Ceremonies | Swiss Tea Ceremonies</title>
+    <meta name="description" content="Choose your tea ceremony: Gongfu Cha, Pin Cha tea appreciation, Lu Yu's Tang dynasty water boiling method, or tea catering for weddings and corporate events.">
+    <link rel="icon" type="image/svg+xml" href="images/logo_raw2.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Our Ceremonies | Swiss Tea Ceremonies">
+    <meta property="og:description" content="Choose your tea ceremony: Gongfu Cha, Pin Cha tea appreciation, Lu Yu's Tang dynasty method, or tea catering for events.">
+    <meta property="og:image" content="https://swissteaceremonies.com/images/tea_hero_image1.jpg">
+    <meta property="og:url" content="https://swissteaceremonies.com/ceremonies.html">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -20,22 +27,28 @@
             <li><a href="about.html">About Me</a></li>
             <li><a href="booking.html">Book Now</a></li>
         </ul>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
     <!-- Ceremonies Grid -->
     <section style="padding-top: 200px; padding-bottom: 100px;">
+        <h2 class="section-title">Our Ceremonies</h2>
+        <p class="section-subtitle">Four ways to experience the art of tea — from intimate guided
+           tastings to full-scale event catering.</p>
         <div class="ceremonies-grid">
             <!-- Lu Yu's Water Boiling Method -->
             <a href="luyu.html" class="ceremony-card">
                 <div class="ceremony-image">
-                    <img src="images/tea_pancha.png" alt="Lu Yu's Water Boiling Method">
+                    <img src="images/luyu_card.jpg" alt="Lu Yu's Water Boiling Method">
                 </div>
                 <div class="ceremony-content">
                     <h3>Lu Yu's Water Boiling Method</h3>
                     <p>Tang Dynasty Tea Practice. Experience the ancient art of tea preparation
                        as documented by the Tea Sage Lu Yu in the Classic of Tea.</p>
                     <div class="ceremony-details">
-                        <span>90 minutes</span>
+                        <span>60 minutes</span>
                         <span class="ceremony-price">€95 per person</span>
                     </div>
                 </div>
@@ -44,14 +57,14 @@
             <!-- Pin Cha -->
             <a href="pincha.html" class="ceremony-card">
                 <div class="ceremony-image">
-                    <img src="images/pincha_ceremony.png" alt="Pin Cha Tea Appreciation">
+                    <img src="images/pincha_card.jpg" alt="Pin Cha Tea Appreciation">
                 </div>
                 <div class="ceremony-content">
                     <h3>Pin Cha (品茶)</h3>
                     <p>The Art of Tea Appreciation. Learn to taste and evaluate tea with all your
                        senses, discovering the subtle nuances of premium Chinese teas.</p>
                     <div class="ceremony-details">
-                        <span>75 minutes</span>
+                        <span>90–120 minutes</span>
                         <span class="ceremony-price">€75 per person</span>
                     </div>
                 </div>
@@ -60,14 +73,14 @@
             <!-- Gongfu Cha -->
             <a href="gongfu.html" class="ceremony-card">
                 <div class="ceremony-image">
-                    <img src="images/teatraditional4.png" alt="Gongfu Cha Ceremony">
+                    <img src="images/gongfu_card.jpg" alt="Gongfu Cha Ceremony">
                 </div>
                 <div class="ceremony-content">
                     <h3>Gongfu Cha (工夫茶)</h3>
                     <p>The Chinese Tea Ceremony. Master the art of making tea with skill using
                        traditional Yixing clay teapots and precise brewing techniques.</p>
                     <div class="ceremony-details">
-                        <span>90 minutes</span>
+                        <span>120 minutes</span>
                         <span class="ceremony-price">€85 per person</span>
                     </div>
                 </div>
@@ -76,7 +89,7 @@
             <!-- Tea Catering -->
             <a href="catering.html" class="ceremony-card">
                 <div class="ceremony-image">
-                    <img src="images/tea_events.png" alt="Tea Catering for Events">
+                    <img src="images/catering_card.jpg" alt="Tea Catering for Events">
                 </div>
                 <div class="ceremony-content">
                     <h3>Tea Catering for Events</h3>
@@ -101,6 +114,13 @@
                 nav.classList.remove('scrolled');
             }
         });
+
+        const navEl = document.querySelector('nav');
+        const navToggle = document.querySelector('.nav-toggle');
+        navToggle.addEventListener('click', function() {
+            navEl.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navEl.classList.contains('open'));
+        });
     </script>
 
     <!-- Footer -->
@@ -110,7 +130,11 @@
             <a href="ceremonies.html">Ceremonies</a>
             <a href="booking.html">Book Now</a>
         </div>
-        <p>&copy; 2026 Tea Ceremony. All rights reserved.</p>
+        <p class="footer-contact">
+            <a href="mailto:misses.c@gmail.com">misses.c@gmail.com</a> &middot;
+            <a href="tel:+41794866815">+41 79 486 68 15</a>
+        </p>
+        <p>&copy; 2026 Swiss Tea Ceremonies. All rights reserved.</p>
     </footer>
 </body>
 </html>

@@ -3,7 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Book Your Experience | Tea Ceremony</title>
+    <title>Book Your Experience | Swiss Tea Ceremonies</title>
+    <meta name="description" content="Book an authentic Chinese tea ceremony in Switzerland — Gongfu Cha, Pin Cha tasting, Lu Yu's method, or tea catering for your event. Confirmed within 24 hours.">
+    <link rel="icon" type="image/svg+xml" href="images/logo_raw2.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Book Your Experience | Swiss Tea Ceremonies">
+    <meta property="og:description" content="Book an authentic Chinese tea ceremony — Gongfu Cha, Pin Cha tasting, Lu Yu's method, or tea catering for your event.">
+    <meta property="og:image" content="https://swissteaceremonies.com/images/tea_hero_image1.jpg">
+    <meta property="og:url" content="https://swissteaceremonies.com/booking.html">
     <link rel="stylesheet" href="css/styles.css">
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
@@ -21,6 +28,9 @@
             <li><a href="about.html">About Me</a></li>
             <li><a href="booking.html">Book Now</a></li>
         </ul>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
     </nav>
 
     <!-- Booking Form Section -->
@@ -34,9 +44,9 @@
                 <label for="ceremony">Select Ceremony *</label>
                 <select id="ceremony" name="ceremony" required>
                     <option value="">Choose a ceremony...</option>
-                    <option value="luyu">Lu Yu's Water Boiling Method - €95/person (90 min)</option>
-                    <option value="pincha">Pin Cha (品茶) - €75/person (75 min)</option>
-                    <option value="gongfu">Gongfu Cha (工夫茶) - €85/person (90 min)</option>
+                    <option value="luyu">Lu Yu's Water Boiling Method - €95/person (60 min)</option>
+                    <option value="pincha">Pin Cha (品茶) - €75/person (90–120 min)</option>
+                    <option value="gongfu">Gongfu Cha (工夫茶) - €85/person (120 min)</option>
                     <option value="catering">Tea Catering for Events - Custom pricing</option>
                 </select>
             </div>
@@ -172,6 +182,13 @@
                 nav.classList.remove('scrolled');
             }
         });
+
+        const navEl = document.querySelector('nav');
+        const navToggle = document.querySelector('.nav-toggle');
+        navToggle.addEventListener('click', function() {
+            navEl.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navEl.classList.contains('open'));
+        });
     </script>
 
     <!-- Footer -->
@@ -181,7 +198,11 @@
             <a href="ceremonies.html">Ceremonies</a>
             <a href="booking.html">Book Now</a>
         </div>
-        <p>&copy; 2026 Tea Ceremony. All rights reserved.</p>
+        <p class="footer-contact">
+            <a href="mailto:misses.c@gmail.com">misses.c@gmail.com</a> &middot;
+            <a href="tel:+41794866815">+41 79 486 68 15</a>
+        </p>
+        <p>&copy; 2026 Swiss Tea Ceremonies. All rights reserved.</p>
     </footer>
 
     <!-- JavaScript for form handling -->
