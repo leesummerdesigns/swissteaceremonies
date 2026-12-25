@@ -463,6 +463,14 @@ footer p {
     opacity: 1;
 }
 
+.footer-credit {
+    margin-top: 8px;
+}
+
+.footer-credit a {
+    color: var(--warm-white);
+}
+
 /* Ceremony Detail Page */
 .ceremony-hero {
     height: 60vh;
